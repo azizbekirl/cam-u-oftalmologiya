@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uz"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Oftalmologiyadan darsliklar | CAMU</title><link rel="stylesheet" href="style.css"></head>
+<body><header><div class="container"><div class="topbar"><span class="university">CAMU</span></div><h1>CAMU talabalari uchun oftalmologiyadan darsliklar</h1><p>12 ta mavzu bo‘yicha nazariy bilimlar, klinik vaziyatlar, diagnostika tamoyillari va nazorat savollari.</p></div></header>
+<main><div class="searchrow"><h2>Dars mavzulari</h2><input id="search" type="search" aria-label="Mavzuni izlash" placeholder="Mavzuni izlash..."></div><p id="status" role="status" class="refnote">Mavzuni tanlang — dars alohida brauzer varag‘ida ochiladi.</p><div class="topics"><a class="topic" href="mavzu1.html" target="_blank" rel="noopener"><h3><span class="number">1-mavzu:</span> Ko‘ruv a’zosining klinik anatomiyasi.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu2.html" target="_blank" rel="noopener"><h3><span class="number">2-mavzu:</span> Ko‘ruv a’zosining faoliyati. Ko‘ruv a’zosini tekshirish usullari.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu3.html" target="_blank" rel="noopener"><h3><span class="number">3-mavzu:</span> Klinik refraksiya. Akkomodatsiya. Refraksiya buzilishlari. Astigmatizm.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu4.html" target="_blank" rel="noopener"><h3><span class="number">4-mavzu:</span> Qovoq kasalliklari. Ko‘z yosh apparati kasalliklari.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu5.html" target="_blank" rel="noopener"><h3><span class="number">5-mavzu:</span> Kon’yunktiva kasalliklari. Shox parda va sklera kasalliklari.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="qontomir.html" target="_blank" rel="noopener"><h3><span class="number">6-mavzu:</span> Qon tomir parda kasalliklari.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu7.html" target="_blank" rel="noopener"><h3><span class="number">7-mavzu:</span> To‘r parda va shishasimon tana kasalliklari.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu8.html" target="_blank" rel="noopener"><h3><span class="number">8-mavzu:</span> Ko‘ruv nervi kasalliklari.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu9.html" target="_blank" rel="noopener"><h3><span class="number">9-mavzu:</span> Birlamchi glaukoma. Ikkilamchi glaukoma.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu10.html" target="_blank" rel="noopener"><h3><span class="number">10-mavzu:</span> G‘ilaylik. G‘ilaylikning asosiy turlari, sabablari, tekshirish usullari, differensial diagnostikasi va davolash.</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu11.html" target="_blank" rel="noopener"><h3><span class="number">11-mavzu:</span> Umumiy kasalliklarda ko‘ruv a’zosidagi o‘zgarishlar (qandli diabet, gipertoniya kasalligi, ateroskleroz, buyrak va qon kasalliklari, endokrin buzilishlar, infeksion kasalliklar).</h3><span class="arrow" aria-hidden="true">↗</span></a>
+<a class="topic" href="mavzu12.html" target="_blank" rel="noopener"><h3><span class="number">12-mavzu:</span> Ko‘ruv a’zosi jarohatlari. Onkooftalmologiya.</h3><span class="arrow" aria-hidden="true">↗</span></a></div>
+<div class="note"><strong>Ta’limiy eslatma:</strong> Sayt tibbiyot talabalari uchun mustaqil o‘qish materialidir. Undagi umumiy ma’lumotlar klinik protokol, shifokor ko‘rigi yoki o‘qituvchi nazoratidagi amaliyotning o‘rnini bosmaydi. Har bir mavzu so‘ngida ishonchli elektron manbalar berilgan.</div></main>
+<script>
+const input=document.getElementById('search');
+const cards=[...document.querySelectorAll('.topic')];
+input.addEventListener('input',()=>{
+ const query=input.value.toLowerCase().trim();
+ let count=0;
+ cards.forEach(card=>{card.hidden=!card.textContent.toLowerCase().includes(query);if(!card.hidden)count++;});
+ document.getElementById('status').textContent=query ? count+' ta mavzu topildi.' : 'Mavzuni tanlang — dars alohida brauzer varag‘ida ochiladi.';
+});
+</script><footer>CAMU uchun oftalmologiya o‘quv materiallari · Mustaqil ta’lim sahifasi</footer></body></html>
